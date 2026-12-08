@@ -1,0 +1,101 @@
+[gd_scene load_steps=5 format=3 uid="uid://b4xsjbcndwjw2"]
+
+[ext_resource type="Texture2D" uid="uid://5qmao5xpxffy" path="res://Tiles/healthBar.png" id="1_q16dn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l5g47"]
+bg_color = Color(0.14117648, 0.12941177, 0.20392157, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.07165483, 0.06405934, 0.112164095, 1)
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q16dn"]
+bg_color = Color(1, 0, 0, 0.39215687)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_etfsd"]
+bg_color = Color(0, 0, 1, 0.39215687)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="healthBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 17.0
+offset_right = 264.0
+offset_bottom = 44.0
+theme_override_styles/background = SubResource("StyleBoxFlat_l5g47")
+theme_override_styles/fill = SubResource("StyleBoxFlat_q16dn")
+show_percentage = false
+
+[node name="TextureRect" type="TextureRect" parent="healthBar"]
+layout_mode = 0
+offset_left = -33.0
+offset_top = 3.0
+offset_right = -13.0
+offset_bottom = 23.0
+texture = ExtResource("1_q16dn")
+expand_mode = 1
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="healthBar"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.043
+anchor_top = 0.045
+anchor_right = 0.043
+anchor_bottom = 0.045
+offset_left = -43.6
+offset_top = -10.215
+offset_right = -20.6
+offset_bottom = 31.785
+theme_override_font_sizes/font_size = 30
+text = "H"
+
+[node name="staminaBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 65.0
+offset_right = 164.0
+offset_bottom = 92.0
+theme_override_styles/background = SubResource("StyleBoxFlat_l5g47")
+theme_override_styles/fill = SubResource("StyleBoxFlat_etfsd")
+show_percentage = false
+
+[node name="TextureRect2" type="TextureRect" parent="staminaBar"]
+layout_mode = 0
+offset_left = -33.0
+offset_top = 3.0
+offset_right = -13.0
+offset_bottom = 23.0
+texture = ExtResource("1_q16dn")
+expand_mode = 1
+stretch_mode = 3
+
+[node name="Label2" type="Label" parent="staminaBar"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.043
+anchor_top = 0.045
+anchor_right = 0.043
+anchor_bottom = 0.045
+offset_left = -36.3
+offset_top = -10.215
+offset_right = -13.3
+offset_bottom = 31.785
+theme_override_font_sizes/font_size = 30
+text = "S"
